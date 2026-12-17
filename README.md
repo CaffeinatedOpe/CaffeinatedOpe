@@ -5,7 +5,7 @@
 ### ope (ˈōp)
 1. an exclamation of surprise
 
-Most of my stuff is on [Codeberg](https://codeberg.org/CaffeinatedOpe), you should check it out there.
+Most of my stuff is on [git.gay](https://git.gay/CaffeinatedOpe), you should check it out there.
 
 [![GitHub followers](https://img.shields.io/github/followers/CaffeinatedOpe)](https://github.com/caffeinatedope)
 [![GitHub User's stars](https://img.shields.io/github/stars/CaffeinatedOpe)](https://github.com/caffeinatedope)
